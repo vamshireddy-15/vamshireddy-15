@@ -1,33 +1,41 @@
-<img src="./assets/art/orbit.svg" width="100%" alt="Vamshi Reddy | Web development and UI design">
+<img src="./assets/header.svg" width="100%" alt="Vamshi Reddy — CSE undergraduate, web development and UI design">
 
-<p align="center"><a href="https://www.linkedin.com/in/vamshi15/"><img src="./assets/art/linkedin.svg" width="31%" alt="LinkedIn"></a> <a href="mailto:vamshireddy1512@gmail.com"><img src="./assets/art/email.svg" width="31%" alt="Email Vamshi"></a> <a href="https://github.com/vamshireddy-15?tab=repositories"><img src="./assets/art/github.svg" width="31%" alt="GitHub repositories"></a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vamshi15/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:vamshireddy1512@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/vamshireddy-15?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-<img src="./assets/art/about.svg" width="100%" alt="I’m a Computer Science and Engineering student at MLRIT in Hyderabad. I build web applications that help students submit print orders and farmers plan their fieldwork. Team projects and hackathons help me build my programming and problem-solving skills. I’m also interested in UI/UX design.">
+### About me
 
-## Tech stack
+I'm a Computer Science and Engineering student at MLRIT in Hyderabad. I build web applications that help students submit print orders and farmers plan their fieldwork. Team projects and hackathons help me build my programming and problem-solving skills. I'm also interested in UI/UX design.
 
-<p align="center"><img src="./assets/art/tool0.svg" width="49%" alt="Languages | Java · Python · TypeScript"> <img src="./assets/art/tool1.svg" width="49%" alt="Frontend | React · Vite · CSS"></p>
+### Selected projects
 
-<p align="center"><img src="./assets/art/tool2.svg" width="49%" alt="Backend | Spring Boot · PostgreSQL"> <img src="./assets/art/tool3.svg" width="49%" alt="Design | Figma · Canva"></p>
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **Kinspace** | Shared living, group travel and private IOUs in a full-stack PWA. | [Code](https://github.com/vamshireddy-15/kinspace) · [Early access](https://kinspace-preview.vamshireddy1512.workers.dev) |
+| **FarmWise** | English/Telugu farm planning with GPS-based forecasts. | [Code](https://github.com/vamshireddy-15/farmwise) · [Demo](https://farmwise.gangadharsivaneni.tech/) |
+| **ASHA Saathi** | Landing page for an offline health-worker companion app. | [Code](https://github.com/vamshireddy-15/asha-saathi-website) · [Website](https://asha-saathi-website.vercel.app) |
+| **Printly** | Campus printing service built and deployed during AWS Cloud Trek. | [Code](https://github.com/vamshireddy-15/digitalxerox) · [Contribution](https://github.com/gangadhar-sivaneni/digitalxerox/pull/2) |
 
-## Selected work
+### Toolkit
 
-<p align="center"><a href="https://github.com/vamshireddy-15/farmwise"><img src="./assets/art/one.svg" width="49%" alt="FarmWise | Bilingual farm planner"></a> <a href="https://github.com/vamshireddy-15/asha-saathi-website"><img src="./assets/art/two.svg" width="49%" alt="ASHA Saathi | App landing page"></a></p>
+**Languages** &nbsp; `C` `Java` `Python` `JavaScript` `TypeScript` `SQL`
 
-**FarmWise** · Our team built a farm planner in English and Telugu. I used GPS coordinates and Open-Meteo to show local forecasts alongside crop information.
+**Web & backend** &nbsp; `React` `Vite` `Node.js` `Spring Boot` `PostgreSQL` `Supabase`
 
-**ASHA Saathi** · I built the HTML and CSS landing page where frontline health workers can learn about the Android app and download it.
+**Cloud & design** &nbsp; `AWS` `Cloudflare` `Git` `Figma` `Canva`
 
-**Printly** · At AWS Cloud Trek, a teammate and I built and deployed a campus printing service. Students could upload files, choose print settings and track their orders. <a href="https://github.com/gangadhar-sivaneni/digitalxerox/pull/2">View my documentation PR</a>
+### Highlights
 
-## Design highlight
+- **Workshop Carnival 2.0** — Won the UI/UX track with a team travel-app prototype.
+- **Zenith 2K26** — ASHA Saathi shortlisted among the top 25 teams.
 
-My teammate and I learned Figma in two days and designed a travel app prototype that won the **UI/UX track at MLRIT’s Workshop Carnival 2.0**.
+### GitHub activity
 
-## GitHub activity
+<a href="https://github.com/vamshireddy-15#js-contribution-activity"><img src="./assets/stats.svg" width="100%" alt="Public GitHub contributions, active days and longest streak"></a>
 
-<img src="./assets/data/stats.svg" width="100%" alt="26-week total, active days and highest weekly count">
+<img src="./assets/snake.svg" width="100%" alt="Animated snake clearing real contribution squares from the public GitHub calendar">
 
-<a href="https://github.com/vamshireddy-15#js-contribution-activity"><img src="./assets/data/activity.svg" width="100%" alt="Activity by day over 26 weeks. Open the full GitHub calendar."></a>
-
-<img src="./assets/art/wave.svg" width="100%" alt="">
+<sub>Public GitHub calendar · Refreshed daily · <a href="https://github.com/vamshireddy-15#js-contribution-activity">View GitHub activity</a> · <a href="https://github.com/vamshireddy-15/vamshireddy-15/actions">Update status</a></sub>
