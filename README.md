@@ -12,13 +12,17 @@
 
 ## Selected work
 
-<p align="center"><a href="https://github.com/vamshireddy-15/farmwise"><img src="./assets/art/one.svg" width="49%" alt="FarmWise | Bilingual farm planner"></a> <a href="https://github.com/vamshireddy-15/asha-saathi-website"><img src="./assets/art/two.svg" width="49%" alt="ASHA Saathi | App landing page"></a></p>
+<p align="center"><a href="https://github.com/vamshireddy-15/kinspace"><img src="./assets/art/kinspace.svg" width="49%" alt="Kinspace | Shared living and travel"></a> <a href="https://github.com/vamshireddy-15/farmwise"><img src="./assets/art/one.svg" width="49%" alt="FarmWise | Bilingual farm planner"></a></p>
 
-**FarmWise** · Our team built a farm planner in English and Telugu. I used GPS coordinates and Open-Meteo to show local forecasts alongside crop information.
+<p align="center"><a href="https://github.com/vamshireddy-15/asha-saathi-website"><img src="./assets/art/two.svg" width="49%" alt="ASHA Saathi | App landing page"></a> <a href="https://github.com/vamshireddy-15/digitalxerox"><img src="./assets/art/printly.svg" width="49%" alt="Printly | Campus print ordering"></a></p>
 
-**ASHA Saathi** · I built the HTML and CSS landing page where frontline health workers can learn about the Android app and download it.
+**Kinspace** · An installable full-stack workspace for shared living, group travel, split expenses and private IOUs. Built with React, TypeScript, Cloudflare Workers and Supabase. [Early-access preview](https://kinspace-preview.vamshireddy1512.workers.dev) · [Code](https://github.com/vamshireddy-15/kinspace)
 
-**Printly** · At AWS Cloud Trek, a teammate and I built and deployed a campus printing service. Students could upload files, choose print settings and track their orders. <a href="https://github.com/gangadhar-sivaneni/digitalxerox/pull/2">View my documentation PR</a>
+**FarmWise** · Our team built a bilingual farm planner with field mapping, crop planning and location-based weather forecasts. I worked on GPS-based forecasts using Open-Meteo. [Demo](https://farmwise.gangadharsivaneni.tech) · [Code](https://github.com/vamshireddy-15/farmwise)
+
+**ASHA Saathi** · I built the responsive HTML/CSS landing page for our offline-first health-worker protocol companion, shortlisted among the top 25 teams at Zenith 2K26. [Website code](https://github.com/vamshireddy-15/asha-saathi-website) · [Team project](https://github.com/gangadhar-sivaneni/asha-saathi-hc05)
+
+**Printly** · A teammate and I built and deployed a campus printing service at AWS Cloud Trek, supporting document uploads, order tracking and staff/admin management. [Code](https://github.com/vamshireddy-15/digitalxerox) · [Contribution](https://github.com/gangadhar-sivaneni/digitalxerox/pull/2)
 
 ## Design highlight
 
